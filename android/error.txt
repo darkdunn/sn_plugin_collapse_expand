@@ -1,0 +1,23 @@
+2026-06-17 09:22:39.340 16961-18551 PluginApp               com.ratta.supernote.pluginhost       I  Successfully loaded trailsSize2
+2026-06-17 09:22:39.340 16961-18551 PluginApp               com.ratta.supernote.pluginhost       I  Temp file cleanup: trails_temp.dat, deleted: true
+2026-06-17 09:22:39.341 16961-18551 CollapseExpandModule    com.ratta.supernote.pluginhost       I  expand firstElement userData:{"collapseType":"-100","pointMap":"{\"1\":{\"x\":548,\"y\":668}}"}
+2026-06-17 09:22:39.342 16961-18551 Binder                  com.ratta.supernote.pluginhost       W  Caught a RuntimeException from the binder stub implementation.
+                                                                                                    java.lang.RuntimeException: org.json.JSONException: Value {"1":{"x":548,"y":668}} at pointMap of type java.lang.String cannot be converted to JSONObject
+                                                                                                    	at com.sn_plugin_collapse_expand.CollapseExpandModule.lambda$expand$3(CollapseExpandModule.java:170)
+                                                                                                    	at com.sn_plugin_collapse_expand.CollapseExpandModule.$r8$lambda$MQ_w1K2I-OzM0Lhn2GDjg70IQK8(Unknown Source:0)
+                                                                                                    	at com.sn_plugin_collapse_expand.CollapseExpandModule$$ExternalSyntheticLambda3.onResponse(D8$$SyntheticClass:0)
+                                                                                                    	at com.ratta.supernote.pluginhost.manager.PluginClientBinder$4.onResponse(PluginClientBinder.java:192)
+                                                                                                    	at com.ratta.supernote.plugincorelib.callback.IRequestClientCallback$Stub.onTransact(IRequestClientCallback.java:66)
+                                                                                                    	at android.os.Binder.execTransactInternal(Binder.java:1159)
+                                                                                                    	at android.os.Binder.execTransact(Binder.java:1123)
+                                                                                                    Caused by: org.json.JSONException: Value {"1":{"x":548,"y":668}} at pointMap of type java.lang.String cannot be converted to JSONObject
+                                                                                                    	at org.json.JSON.typeMismatch(JSON.java:101)
+                                                                                                    	at org.json.JSONObject.getJSONObject(JSONObject.java:624)
+                                                                                                    	at com.sn_plugin_collapse_expand.CollapseExpandModule.lambda$expand$3(CollapseExpandModule.java:135)
+                                                                                                    	at com.sn_plugin_collapse_expand.CollapseExpandModule.$r8$lambda$MQ_w1K2I-OzM0Lhn2GDjg70IQK8(Unknown Source:0) 
+                                                                                                    	at com.sn_plugin_collapse_expand.CollapseExpandModule$$ExternalSyntheticLambda3.onResponse(D8$$SyntheticClass:0) 
+                                                                                                    	at com.ratta.supernote.pluginhost.manager.PluginClientBinder$4.onResponse(PluginClientBinder.java:192) 
+                                                                                                    	at com.ratta.supernote.plugincorelib.callback.IRequestClientCallback$Stub.onTransact(IRequestClientCallback.java:66) 
+                                                                                                    	at android.os.Binder.execTransactInternal(Binder.java:1159) 
+                                                                                                    	at android.os.Binder.execTransact(Binder.java:1123) 
+2026-06-17 09:22:39.389 17638-17638 NotePresenter           com.ratta.supernote.note             I  isFullscreenDisableArea: false

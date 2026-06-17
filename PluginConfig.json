@@ -1,0 +1,16 @@
+﻿{
+    "pluginID":  "u4jcem4uk2lk9ir9",
+    "pluginKey":  "sn_plugin_collapse_expand",
+    "iconPath":  "",
+    "desc":  "",
+    "name":  "sn_plugin_collapse_expand",
+    "versionCode":  "5",
+    "versionName":  "0.0.5",
+    "jsMainPath":  "index",
+    "uses-permissions":[
+        "plugin.permission.FILE:WRITE",
+        "plugin.permission.FILE:READ",
+        "plugin.permission.FILE:DELETE",
+        "plugin.permission.INTERNET"
+    ]
+}
